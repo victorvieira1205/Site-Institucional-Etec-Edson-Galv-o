@@ -1,0 +1,359 @@
+/* ====================================
+   RESPONSIVE STYLES
+   Mobile-first approach
+   ==================================== */
+
+/* Tablet (max-width: 1024px) */
+@media (max-width: 1024px) {
+    :root {
+        --spacing-2xl: 4rem;
+    }
+
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+    
+    .hero {
+        height: 500px;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.125rem;
+    }
+
+    /* Facilities Grid */
+    .facilities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Differentials Grid */
+    .differentials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Courses Grid */
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    /* Testimonial Carousel */
+    .testimonial-card {
+        flex: 0 0 calc(50% - (var(--spacing-lg) / 2));
+    }
+
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--spacing-lg);
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+    :root {
+        --spacing-lg: 1.5rem;
+        --spacing-xl: 2rem;
+        --spacing-2xl: 3rem;
+    }
+
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+
+    h1 { font-size: 1.75rem; }
+    h2 { font-size: 1.5rem; }
+    h3 { font-size: 1.25rem; }
+
+    /* Header */
+    .nav-desktop {
+        display: none;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+    }
+
+    .btn-header {
+        display: none;
+    }
+
+    /* Hero */
+    .hero {
+        height: 450px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn-primary,
+    .hero-buttons .btn-secondary {
+        width: 100%;
+    }
+
+    /* Section Title */
+    .section-title {
+        font-size: 2rem;
+    }
+
+    /* About Section */
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+    }
+
+    .about-image {
+        order: -1;
+    }
+
+    /* Facilities Grid */
+    .facilities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Differentials Grid */
+    .differentials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .differential-icon {
+        width: 64px;
+        height: 64px;
+    }
+
+    /* Courses Grid */
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Testimonial Carousel */
+    .carousel-container {
+        padding: 0 50px;
+    }
+
+    .testimonial-card {
+        flex: 0 0 100%;
+    }
+
+    .carousel-btn {
+        width: 35px;
+        height: 35px;
+    }
+
+    /* AMS Content */
+    .ams-icon {
+        width: 80px;
+        height: 80px;
+    }
+
+    .ams-content h2 {
+        font-size: 1.75rem;
+    }
+
+    .ams-content p {
+        font-size: 1rem;
+    }
+
+    /* Stats */
+    .stat-number {
+        font-size: 3rem;
+    }
+
+    /* Final CTA */
+    .final-cta-content h2 {
+        font-size: 2rem;
+    }
+
+    .final-cta-content p {
+        font-size: 1.125rem;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cta-buttons .btn-primary,
+    .cta-buttons .btn-secondary {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+    }
+
+    .footer-col:first-child {
+        order: 1;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+    :root {
+        --spacing-md: 1rem;
+        --spacing-lg: 1.25rem;
+        --spacing-xl: 1.5rem;
+        --spacing-2xl: 2.5rem;
+    }
+
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.375rem; }
+
+    .hero {
+        height: 400px;
+    }
+
+    .hero-title {
+        font-size: 1.75rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.9375rem;
+    }
+
+    .section-title {
+        font-size: 1.75rem;
+    }
+
+    .carousel-container {
+        padding: 0 40px;
+    }
+
+    .carousel-btn {
+        width: 30px;
+        height: 30px;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+    }
+
+    .btn-primary.large,
+    .btn-secondary.large {
+        padding: 0.875rem 1.75rem;
+        font-size: 1rem;
+    }
+}
+
+/* Course Page Specific Responsive */
+@media (max-width: 1024px) {
+    .course-hero {
+        height: 400px;
+    }
+
+    .course-hero-title {
+        font-size: 2rem;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .labs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .career-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .course-hero {
+        height: 350px;
+    }
+
+    .course-hero-title {
+        font-size: 1.75rem;
+    }
+
+    .course-icon-wrapper {
+        width: 50px;
+        height: 50px;
+    }
+
+    .labs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .career-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .activities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials-course-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* AMS Page Specific Responsive */
+@media (max-width: 768px) {
+    .timeline-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials-ams-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .header,
+    .mobile-menu,
+    .carousel-btn,
+    .btn-primary,
+    .btn-secondary,
+    .footer {
+        display: none;
+    }
+
+    .main-content {
+        padding-top: 0;
+    }
+
+    body {
+        font-size: 12pt;
+        color: #000;
+        background: #fff;
+    }
+
+    .hero {
+        page-break-after: always;
+    }
+
+    .section {
+        page-break-inside: avoid;
+    }
+}
